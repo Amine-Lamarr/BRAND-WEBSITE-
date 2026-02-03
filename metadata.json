@@ -1,0 +1,8 @@
+{
+  "name": "HERO GYM - Build Your Hero Body",
+  "description": "A premium, high-end fitness brand website featuring AI-powered coaching assistance, modern gym scheduling, and membership management.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
